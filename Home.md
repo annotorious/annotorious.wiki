@@ -5,6 +5,7 @@ Welcome to the Annotorious wiki!
 - Examples
   - 'Hello World': how to make an image annotate-able
   - Using the lifecycle events to store annotations 
+- [API Reference](https://github.com/recogito/annotorious/wiki/API-Reference)
 - Developer Guides
   - Customizing styles
   - Creating your own editor components
