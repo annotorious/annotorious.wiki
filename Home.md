@@ -1,6 +1,6 @@
 Welcome to the Annotorious wiki!
 
-- Getting Started
+- [Getting Started](https://github.com/recogito/annotorious/wiki/Getting-Started)
   - The W3C Web Annotation Model
 - Examples
   - 'Hello World': how to make an image annotate-able
