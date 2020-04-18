@@ -24,7 +24,7 @@ only a single `FragmentSelector` with an `xywh=pixel` fragment is supported.
 
 | Argument     | Value                                         |
 |--------------|-----------------------------------------------|
-| `annotation` | the annotation in W3c WebAnnotation format    |
+| `annotation` | the annotation in W3C WebAnnotation format    |
 
 <br/>
 
@@ -34,7 +34,7 @@ Removes an annotation programmatically.
 
 | Argument     | Value                                         |
 |--------------|-----------------------------------------------|
-| `annotation` | the annotation object in WebAnnotation format |
+| `annotation` | annotation in W3C WebAnnotation format or annotation ID |
 
 <br/>
 
