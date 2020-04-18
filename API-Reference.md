@@ -10,7 +10,7 @@ The configuration must be an object with the following properties:
 
 | Property    | Value                                                                                   |
 |-------------|-----------------------------------------------------------------------------------------|
-| `image  `   | __REQUIRED__ the IMG element to make annotate-able or, alternatively, the ID of the element |
+| `image  `   | __REQUIRED__ the IMG element to make annotateable or, alternatively, its ID             |
 
 <br/><br/>
 
