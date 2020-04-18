@@ -93,6 +93,11 @@ Selects an annotation on the image, highlighting its shape and opening the edito
 
 <br/>
 
+### `destroy()`
+
+Destroys this instance of Annotorious, removing the annotation layer on the image.
+
+<br/>
 
 ### `on(event, callback)` 
 
