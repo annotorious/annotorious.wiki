@@ -18,14 +18,13 @@ The configuration must be an object with the following properties:
 
 ### `addAnnotation(annotation)`
 
-Adds an annotation programmatically. The annotation format is that of the 
+Adds an annotation programmatically. The format is the 
 [W3C WebAnnotation model](https://www.w3.org/TR/annotation-model/). At the moment, 
-Annotorious only supports the `FragmentSelector` with an `xywh=pixel` fragment. (This
-is work in progress after all :-)
+only a single `FragmentSelector` with an `xywh=pixel` fragment is supported.
 
 | Argument     | Value                                         |
 |--------------|-----------------------------------------------|
-| `annotation` | the annotation object in WebAnnotation format |
+| `annotation` | the annotation in W3c WebAnnotation format    |
 
 <br/>
 
