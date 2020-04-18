@@ -19,10 +19,10 @@ Below is a (slightly simplified) overview of the project structure.
   |- index.js
 ```
 
-## `public` 
+## Folder `/public` 
 
 Holds a test HTML host page with a demo image, and JSON file with a single test annotation in [W3C Web Annotation]() format.
 
-## `src`
+## Folder `/src`
 
 The project source folder, with the key entrypoint classes.
