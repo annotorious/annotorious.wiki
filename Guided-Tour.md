@@ -29,22 +29,22 @@ Holds a test HTML host page with a demo image, and JSON file with a single test 
 
 The project source folder, with the key entrypoint classes.
 
-- `index.js` is the main application file. It implements the external JS API, prepares the image element
-  by wrapping it in a container DIV, and initializes the `ImageAnnotator`.
-- `ImageAnnotator.jsx` is a React component that forms the head of the application. It manages application
-  state and instantiates: a) the `AnnotationLayer`, which manages image overlays, drawing and selection; and b)
-  the `Editor`, the popup window that opens when selecting an annotations. `Editor` is __not__ part
-  of Annotorious. But is an external dependency, imported from 
+- __index.js__ is the main application file. It implements the external JS API, prepares the image element
+  by wrapping it in a container DIV, and initializes the __ImageAnnotator__.
+- __ImageAnnotator.jsx__ is a React component (attached to the container DIV) that forms the head of the
+  application. It holds application state and instantiates: a) the __AnnotationLayer__, which handles image
+  overlays, drawing and selection; and b) the __Editor__ popup that opens when selecting an annotations.
+  __Editor__ is __not__ part of Annotorious, but an external dependency from 
   [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core). 
-- `ImageAnnotator.scss` contains the styles. Those are primarily for the annotation layer. The popup styles
-  are also imported from [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core).
+- __ImageAnnotator.scss__ contains the styles for the annotation layer. (Popup styles are also imported
+  from [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core).
 
 ### · annotations
 
-The `annotations` subfolder contains the `AnnotationLayer` class, which pulls all the string for rendering
-annotations and drawing new ones.
+The __annotations__ subfolder contains the __AnnotationLayer__ class, which pulls the strings for rendering
+annotations and for drawing new ones.
 
-`RectFragment` contains a range of utility functions for dealing with W3C WebAnnotation 
+__RectFragment__ contains a range of utility functions for dealing with W3C WebAnnotation 
 [Fragment Selectors](https://www.w3.org/TR/annotation-model/#fragment-selector) for rectangular 
 Media Fragments, and drawing them as SVG shapes.
 
