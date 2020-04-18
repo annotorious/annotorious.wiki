@@ -5,8 +5,7 @@ Annotorious is a JavaScript component that adds drawing and commenting functiona
   - Finding help & getting in touch
 - [Online Demo](https://recogito.github.io/annotorious/)
 - Examples & How-tos
-  - 'Hello World': how to make an image annotate-able
-  - Using the lifecycle events to store
+  - Using the lifecycle events to store annotations
   - Customizing styles
 - [API Reference](https://github.com/recogito/annotorious/wiki/API-Reference)
 - [Contributing to Annotorious](https://github.com/recogito/annotorious/wiki/Contributing)
