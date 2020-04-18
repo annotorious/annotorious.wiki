@@ -1,4 +1,4 @@
-Welcome to the Annotorious wiki!
+Annotorious is JavaScript component for adding drawing and commenting functionality to images. Get started with the defaults with just three lines of code, use the extensive JavaScript API to integrate Annotorious with your own applications, or customize and extend it with your own styles and add-on components. 
 
 - [Getting Started](https://github.com/recogito/annotorious/wiki/Getting-Started)
   - The W3C Web Annotation Model
