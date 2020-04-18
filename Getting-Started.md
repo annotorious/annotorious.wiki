@@ -1,7 +1,6 @@
 If you use npm, `npm install @recogito/annotorious`. Otherwise download the 
-[latest release](https://github.com/recogito/annotorious/releases/latest).
-
-Add the script to you page at the end of the `<body>`.
+[latest release](https://github.com/recogito/annotorious/releases/latest) and
+add the script to you page at the end of the `<body>`.
 
 ```html
 <body>
