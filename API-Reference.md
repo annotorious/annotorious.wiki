@@ -38,6 +38,18 @@ Removes an annotation programmatically.
 
 <br/>
 
+### `setAnnotations(annotations)`
+
+Renders the list of annotations to the image, removing any previously
+existing annotations.
+
+| Argument      | Value                                         |
+|---------------|-----------------------------------------------|
+| `annotations` | array of annotations in W3C WebAnnotation format |
+
+
+<br/>
+
 ### `loadAnnotations(url)`
 
 Loads annotations from a JSON file. The method returns a promise, in 
@@ -57,7 +69,7 @@ anno.loadAnnotations(url).then(function(annotations) {
 
 ### `getAnnotations()`
 
-Returns all annotations, according to the current rendered state. 
+Returns all annotations according to the current rendered state, in W3C Web Annotation format. 
 
 <br/>
 
