@@ -41,7 +41,7 @@ The project source folder, with the key entrypoint classes.
   The __Editor__ is __not__ part of Annotorious, but an external dependency from 
   [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core). 
 - __ImageAnnotator.scss__ contains the styles for the annotation layer. (Popup styles are also imported
-  from [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core).
+  from [recogito-client-core](https://github.com/recogito/recogito-client-core).
 
 ## · annotations
 
