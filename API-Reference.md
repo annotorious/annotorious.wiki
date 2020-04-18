@@ -85,7 +85,7 @@ Shows or hides the annotation layer.
 
 ### `selectAnnotation(arg)`
 
-Shows or hides the annotation layer.
+Selects an annotation on the image, highlighting its shape and opening the editor popup.
 
 | Argument  | Value                                    |
 |-----------|------------------------------------------|
