@@ -24,7 +24,8 @@ Below is a (slightly simplified) overview of the project layout.
 
 # · public
 
-Holds a test HTML host page with a demo image, and JSON file with a single test annotation in [W3C Web Annotation]() format.
+The __public__ folder contains a test HTML host page with a demo image, and JSON file with a single test annotation in [W3C Web Annotation]() format. This is what's loaded in the browser when launching
+Annotorious in [development mode](https://github.com/recogito/annotorious/wiki/Contributing#running-in-development-mode).
 
 # · src
 
