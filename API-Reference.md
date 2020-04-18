@@ -41,7 +41,7 @@ Removes an annotation programmatically.
 ### `loadAnnotations(url)`
 
 Loads annotations from a JSON file. The method returns a promise, in 
-case you want to perform actions after the annotations have loaded.
+case you want to perform an action after the annotations have loaded.
 
 ```javascript
 anno.loadAnnotations(url).then(function(annotations) {
