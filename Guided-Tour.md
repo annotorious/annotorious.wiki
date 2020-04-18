@@ -52,7 +52,7 @@ Media Fragments, and drawing them as SVG shapes.
 ## · selection
 
 __selection__ is where all the selection tool implementations live. At the moment, there is only one selection
-tool for selecting rectangle selections, using a "rubberband" metaphor (click defines a border, drag pulls the opposite box of the corner). The selection tool implementation is split in three parts:
+tool, for selecting rectangle regions with a "rubberband" (click and hold to set the first corner, then drag to  the opposite corner). The tool implementation is split in three parts:
 
 - __RubberbandRectSelector.js__ is the main selection tool entry point and handles the drawing lifecycle
 - __RubberbandRect.js__ contains the SVG drawing code for the rubberband
