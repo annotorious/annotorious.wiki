@@ -40,8 +40,8 @@ Removes an annotation programmatically.
 
 ### `loadAnnotations(url)`
 
-Loads annotations from a JSON-LD source. The method returns a promise, in 
-case you want to do something after the annotations have loaded.
+Loads annotations from a JSON file. The method returns a promise, in 
+case you want to perform actions after the annotations have loaded.
 
 ```javascript
 anno.loadAnnotations(url).then(function(annotations) {
