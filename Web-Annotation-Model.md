@@ -1,31 +1,31 @@
-...todo...
-
-Annotorious supports annotations in JSON format according to the
-[W3C Web Annotation model](https://www.w3.org/TR/annotation-model/).
+Annotorious uses the [W3C Web Annotation model](https://www.w3.org/TR/annotation-model/). For the 
+time being, the only supported `selector` type is a single __FragmentSelector__ with a rectangle
+selection, according to the [W3C Media Fragments URI](https://www.w3.org/TR/media-frags/) format,
+using the `xywh` scheme and pixel coordinates.
 
 ```json
-{
+{ 
   "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://example.org/annotation/494718ed-72a7-4d33-b78e-e74b5f00259e",
+  "id": "#a88b22d0-6106-4872-9435-c78b5e89fede",
   "type": "Annotation",
   "body": [{
     "type": "TextualBody",
-    "value": "This is a comment."
-  },{
+    "value": "It's Hallstatt in Upper Austria"
+  }, {
     "type": "TextualBody",
-    "value": "MyTag",
-    "purpose": "tagging"
+    "purpose": "tagging",
+    "value": "Hallstatt"
+  }, {
+    "type": "TextualBody",
+    "purpose": "tagging",
+    "value": "Upper Austria"
   }],
   "target": {
-    "source": "http://example.com/my-page",
-    "selector": [{
-      "type": "TextQuoteSelector",
-      "exact": "Troy"
-    },{
-      "type": "TextPositionSelector",
-      "start": 106,
-      "end": 110
-    }]
+    "selector": {
+      "type": "FragmentSelector",
+      "conformsTo": "http://www.w3.org/TR/media-frags/",
+      "value": "xywh=pixel:270,120,90,170"
+    }
   }
 }
 ```
