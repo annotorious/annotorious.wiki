@@ -1,7 +1,7 @@
-...todo...
+If you use npm, `npm install @recogito/annotorious`. Otherwise download the 
+[latest release](https://github.com/recogito/annotorious/releases/latest).
 
-
-Make an image annotate-able with just a few lines of JavaScript.
+Add the script to you page at the end of the `<body>`.
 
 ```html
 <body>
