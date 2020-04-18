@@ -28,13 +28,13 @@ only a single `FragmentSelector` with an `xywh=pixel` fragment is supported.
 
 <br/>
 
-### `removeAnnotation(annotation)`
+### `removeAnnotation(arg)`
 
 Removes an annotation programmatically. 
 
 | Argument     | Value                                         |
 |--------------|-----------------------------------------------|
-| `annotation` | annotation in W3C WebAnnotation format or annotation ID |
+| `arg` | the annotation in W3C WebAnnotation format or the annotation ID |
 
 <br/>
 
@@ -82,6 +82,17 @@ Shows or hides the annotation layer.
 | `visible` | if `true` show the annotation layer, otherwise hide it |
 
 <br/>
+
+### `selectAnnotation(arg)`
+
+Shows or hides the annotation layer.
+
+| Argument  | Value                                    |
+|-----------|------------------------------------------|
+| `arg` | the annotation or the annotation ID |
+
+<br/>
+
 
 ### `on(event, callback)` 
 
