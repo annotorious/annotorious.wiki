@@ -2,8 +2,6 @@ If you use npm, `npm install @recogito/annotorious`. Otherwise download the
 [latest release](https://github.com/recogito/annotorious/releases/latest) and
 add the script to your HTML page at the end of the `<body>` section.
 
-For more information, see the full [API Reference](https://github.com/recogito/annotorious/wiki/API-Reference).
-
 ```html
 <body>
   <div id="content">
@@ -27,3 +25,6 @@ For more information, see the full [API Reference](https://github.com/recogito/a
   <script type="text/javascript" src="annotorious-2.0.1-alpha.min.js"></script>
 </body>
 ```
+
+For more information on using Annotorious, see the full [API Reference](https://github.com/recogito/annotorious/wiki/API-Reference).
+
