@@ -22,13 +22,13 @@ Below is a (slightly simplified) overview of the project layout.
   |- index.js
 ```
 
-# · public
+# 📁 public
 
 The __public__ folder contains an HTML test page with a demo image, and a JSON file with a single annotation
 in [W3C Web Annotation](https://github.com/recogito/annotorious/wiki/Web-Annotation-Model) format. This is
 what's loaded in the browser when launching Annotorious in [development mode](https://github.com/recogito/annotorious/wiki/Contributing#running-in-development-mode).
 
-# · src
+# 📁 src
 
 The project source folder, with the key entrypoint classes.
 
@@ -43,7 +43,7 @@ The project source folder, with the key entrypoint classes.
 - __ImageAnnotator.scss__ contains the styles for the annotation layer. (Styles for the Editor are also 
   imported from [recogito-client-core](https://github.com/recogito/recogito-client-core)).
 
-## · annotations
+## 📁 annotations
 
 The __annotations__ subfolder contains the __AnnotationLayer__ class, which appends an SVG element to the
 application container DIV (positioned in front of the image) and pulls the strings for rendering
@@ -53,7 +53,7 @@ __RectFragment__ contains a range of utility functions for dealing with W3C WebA
 [Fragment Selectors](https://www.w3.org/TR/annotation-model/#fragment-selector) for rectangular 
 Media Fragments, and drawing them as SVG shapes.
 
-## · selection
+## 📁 selection
 
 __selection__ is where all the selection tool implementations live. At the moment, there is only one selection
 tool, for selecting rectangle regions with a "rubberband" (click and hold to set the first corner, then drag to  the opposite corner). The tool implementation is split in three parts:
