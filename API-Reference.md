@@ -73,6 +73,16 @@ Returns all annotations according to the current rendered state, in W3C Web Anno
 
 <br/>
 
+### `setAnnotationsVisible(visible)`
+
+Shows or hides the annotation layer.
+
+| Argument  | Value                                    |
+|-----------|------------------------------------------|
+| `visible` | if `true` show the annotation layer, otherwise hide it |
+
+<br/>
+
 ### `on(event, callback)` 
 
 Subscribe to an event. (See [Events](#events) for the list.)
