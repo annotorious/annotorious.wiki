@@ -143,4 +143,39 @@ Fired when an existing annotation was updated.
 | `annotation` | the updated annotation                 |
 | `previous`   | the annotation state before the update |
 
+<br/>
+
+### `deleteAnnotation(annotation)`
+
+Fired when an existing annotation was deleted.
+
+| Argument     | Value                                  |
+|--------------|----------------------------------------|
+| `annotation` | the deleted annotation                 |
+
+<br/>
+
+### `mouseEnterAnnotation(annotation, event)`
+
+Fired when the mouse moves into an existing annotation.
+
+| Argument     | Value                                  |
+|--------------|----------------------------------------|
+| `annotation` | the annotation                         |
+| `event`      | the original mouse event               |
+
+<br/>
+
+### `mouseLeaveAnnotation(annotation, event)`
+
+Fired when the mouse moves out of an existing annotation.
+
+| Argument     | Value                                  |
+|--------------|----------------------------------------|
+| `annotation` | the annotation                         |
+| `event`      | the original mouse event               |
+
 <br/><br/>
+
+
+
