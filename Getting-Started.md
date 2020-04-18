@@ -25,3 +25,5 @@ add the script to you page at the end of the `<body>`.
   <script type="text/javascript" src="annotorious-2.0.1-alpha.min.js"></script>
 </body>
 ```
+
+For more information, see the full [API Reference](https://github.com/recogito/annotorious/wiki/API-Reference).
