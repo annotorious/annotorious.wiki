@@ -30,6 +30,6 @@ The project source folder, with the key entrypoint classes.
 - `index.js` is the main application file. It implements the external JS API, prepares the image element
   by wrapping it in a container DIV, and initializes the `ImageAnnotator`.
 - `ImageAnnotator.jsx` is a React Component that forms the head of the application. It manages application
-  state and instantiates:
-  1. the `AnnotationLayer`, which manages the image overlays, drawing and selection
-  2. the `Editor` popup window, which is imported from the external `recogito-client-core` package 
+  state and instantiates: a) the `AnnotationLayer`, which manages image overlays, drawing and selection; and b)
+  the `Editor`, the popup window that opens when selecting an annotations. `Editor` is __not__ part
+  of Annotorious. But is an external dependency, imported from the `recogito-client-core` package. 
