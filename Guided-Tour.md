@@ -41,11 +41,19 @@ The project source folder, with the key entrypoint classes.
 
 ### · annotations
 
-The __annotations__ subfolder contains the __AnnotationLayer__ class, which pulls the strings for rendering
-annotations and for drawing new ones.
+The __annotations__ subfolder contains the __AnnotationLayer__ class, which appends an SVG element to the
+application container DIV (positioned in front of the image) and pulls the strings for rendering
+annotations and drawing new ones.
 
 __RectFragment__ contains a range of utility functions for dealing with W3C WebAnnotation 
 [Fragment Selectors](https://www.w3.org/TR/annotation-model/#fragment-selector) for rectangular 
 Media Fragments, and drawing them as SVG shapes.
 
 ### · selection
+
+__selection__ is where all the selection tool implementations live. At the moment, there is only one selection
+tool for selecting rectangle selections, using a "rubberband" metaphor (click defines a border, drag pulls the opposite box of the corner). The selection tool implementation is split in three parts:
+
+- __RubberbandRectSelector.js__ is the main selection tool entry point and handles the drawing lifecycle.
+- __RubberbandRect.js__ contains the SVG drawing code for the rubberband
+- __EditableRect.js__ contains the code needed for moving and resizing an existing rectangle selection.
