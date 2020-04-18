@@ -1,36 +1,28 @@
 ...todo...
 
+
+Make an image annotate-able with just a few lines of JavaScript.
+
 ```html
 <body>
-  <!-- The text content we want to annotate -->
-  <pre id="content">My text to annotate.</pre>
-
-  <!-- Initialize Recogito and load a bunch of annotations -->
-  <script type="text/javascript">
+  <div id="content">
+    <img id="hallstatt" src="640px-Hallstatt.jpg">
+  </div>
+  <script>
     (function() {
-
-      var r = Recogito.init({
-        // REQUIRED - id of the element to make annotate-able
-        content: 'content',
-
-        // OPTIONAL - 'true' for read-only display (default = false)
-        readOnly: false,
-
-        // OPTIONAL - a function that allows you to add your
-        // your own CSS class names based on annotation characteristics.
-        formatter: function(annotation) {
-          return 'my-class';
-        }
+      var anno = Annotorious.init({
+        image: 'hallstatt' // image element or ID
       });
 
-      r.loadAnnotations('annotations.w3c.json');
+      anno.loadAnnotations('annotations.w3c.json');
 
       // Add event handlers using .on  
       r.on('createAnnotation', function(annotation) {
         // Do something
       });
-
-    })();
+    })()
   </script>
+
+  <script type="text/javascript" src="annotorious-2.0.1-alpha.min.js"></script>
 </body>
 ```
