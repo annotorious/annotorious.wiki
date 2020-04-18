@@ -4,7 +4,7 @@ To contribute to Annotorious, simply fork [our repository](https://github.com/re
 
 - Clone the repository
 - Run `npm install` to download project dependencies
-- `npm start` launches the Webpack development server and runs the project in development mode
+- Run `npm start` to launch the project in development mode
 - Go to <http://localhost:3000/>
 
 ## Building a distribution bundle
