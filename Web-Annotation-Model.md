@@ -28,4 +28,4 @@ RecogitoJS supports annotations in JSON-LD, according to the
     }]
   }
 }
-ˋˋˋ
+```
