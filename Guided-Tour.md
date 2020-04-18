@@ -1,5 +1,5 @@
-Annotorious is a mixed vanilla JavaScript/React application. Shape rendering and interactive drawing
-is implemented in [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG). The editor popup window is a React component imported from [@recogito/recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core), an npm package providing core web annotation components.
+Annotorious is a mixed vanilla JavaScript & React application. Shape rendering and interactive drawing
+is implemented in [SVG](https://developer.mozilla.org/en-US/docs/Web/SVG). The editor popup window is a React component imported from [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core), an npm package providing core web annotation components.
 
 Below is a (slightly simplified) overview of the project layout. 
 
