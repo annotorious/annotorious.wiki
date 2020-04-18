@@ -37,8 +37,8 @@ The project source folder, with the key entrypoint classes.
   by wrapping it in a container DIV, and initializes the __ImageAnnotator__.
 - __ImageAnnotator.jsx__ is a React component (attached to the container DIV) that forms the head of the
   application. It holds application state and instantiates: a) the __AnnotationLayer__, which handles image
-  overlays, drawing and selection; and b) the __Editor__ popup that opens when selecting an annotations.
-  __Editor__ is __not__ part of Annotorious, but an external dependency from 
+  overlays, drawing and selection; and b) the __Editor__ popup that opens when an annotation is selected.
+  The __Editor__ is __not__ part of Annotorious, but an external dependency from 
   [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core). 
 - __ImageAnnotator.scss__ contains the styles for the annotation layer. (Popup styles are also imported
   from [recogito-client-core](https://www.npmjs.com/package/@recogito/recogito-client-core).
