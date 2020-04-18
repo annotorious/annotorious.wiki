@@ -1,6 +1,6 @@
 ...todo...
 
-RecogitoJS supports annotations in JSON-LD, according to the
+Annotorious supports annotations in JSON format according to the
 [W3C Web Annotation model](https://www.w3.org/TR/annotation-model/).
 
 ```json
