@@ -32,7 +32,8 @@ what's loaded in the browser when launching Annotorious in [development mode](ht
 
 The project source folder, with the key entrypoint classes.
 
-- __index.js__ is the main application file. It implements the external JS API, prepares the image element
+- __index.js__ is the main application file. It implements the 
+  [external API](https://github.com/recogito/annotorious/wiki/API-Reference), prepares the image element
   by wrapping it in a container DIV, and initializes the __ImageAnnotator__.
 - __ImageAnnotator.jsx__ is a React component (attached to the container DIV) that forms the head of the
   application. It holds application state and instantiates: a) the __AnnotationLayer__, which handles image
