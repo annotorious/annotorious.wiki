@@ -9,5 +9,6 @@ Annotorious is a JavaScript component that adds drawing and commenting functiona
   - Customizing styles
 - [API Reference](https://github.com/recogito/annotorious/wiki/API-Reference)
 - [Contributing to Annotorious](https://github.com/recogito/annotorious/wiki/Contributing)
-  - Developer Guide
+  - Contributors guide
+  - Guided tour of the codebase
   - Creating custom editor components
