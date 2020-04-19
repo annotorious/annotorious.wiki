@@ -19,7 +19,7 @@ The configuration must be an object with the following properties:
 ### `addAnnotation(annotation)`
 
 Adds an annotation programmatically. The format is the 
-[W3C WebAnnotation model](https://www.w3.org/TR/annotation-model/). At the moment, 
+[W3C WebAnnotation model](https://github.com/recogito/annotorious/wiki/Web-Annotation-Model). At the moment, 
 only a single `FragmentSelector` with an `xywh=pixel` fragment is supported.
 
 | Argument     | Value                                         |
@@ -176,6 +176,5 @@ Fired when the mouse moves out of an existing annotation.
 | `event`      | the original mouse event               |
 
 <br/><br/>
-
 
 
