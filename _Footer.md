@@ -1,1 +1,1 @@
-__[Back to Annotorious Wiki Home](https://github.com/recogito/annotorious/wiki)__ 
+__[Back to Annotorious Wiki Home](https://github.com/recogito/annotorious/wiki)__ | __[recogito-client-core Documentation](https://github.com/recogito/recogito-client-core/wiki)__
