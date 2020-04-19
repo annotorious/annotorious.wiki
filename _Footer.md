@@ -1,1 +1,1 @@
-__Annotorious Wiki__ 
+__[Back to Annotorious Wiki Home](https://github.com/recogito/annotorious/wiki)__ 
