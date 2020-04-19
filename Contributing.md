@@ -1,6 +1,6 @@
 To contribute to Annotorious, simply fork [our repository](https://github.com/recogito/annotorious) and hack away. We welcome pull requests - both for our code, as well as for our documentation!
 
-## Running in development mode 
+## Developing
 
 - Clone the repository
 - Run `npm install` to download project dependencies
