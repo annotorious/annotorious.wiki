@@ -124,6 +124,16 @@ all event handlers for this event will be unsubscribed.
 
 ## Events
 
+### `selectAnnotation(annotation)` 
+
+Fired when the user selects an annotation.
+
+| Argument     | Value                                      |
+|--------------|--------------------------------------------|
+| `annotation` | the annotation in W3C WebAnnotation format |
+
+<br/>
+
 ### `createAnnotation(annotation)` 
 
 Fired when a new annotation is created from a user selection.
@@ -176,5 +186,4 @@ Fired when the mouse moves out of an existing annotation.
 | `event`      | the original mouse event               |
 
 <br/><br/>
-
 
