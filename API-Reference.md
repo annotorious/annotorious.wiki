@@ -97,9 +97,9 @@ Selects an annotation on the image, highlighting its shape and opening the edito
 
 When a new annotation is created, Annotorious will automatically apply the given 
 template. The template can be a single annotation body, or an array of bodies.
-If `openEditor` is set to true, the editor popup will open, allow the user to 
-edit the annotation normally. Otherwise, __only__ the template will be applied, 
-and the editor will not open. 
+If `openEditor` is set to true, the editor popup will open, allowing the user to 
+edit the annotation normally. Otherwise, Annotorious will __instantly__ create an 
+annotation from the template bodies __only__. The editor will not open. 
 
 Use this method if you want to implement batch- or fast annotation modes, where
 the same annotation should be applied repeatedly, and the user should only take
