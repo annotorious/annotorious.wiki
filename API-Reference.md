@@ -12,7 +12,7 @@ The configuration must be an object with the following properties:
 |-------------|-------------------------------------------------------------------------------------|---------|
 | `image`     | __REQUIRED__ the DOM image element to make annotate-able or, alternatively, it the element ID | -       |
 | `readOnly`  | Set to `true` to display annotations read-only            | `false`    |
-| `headless`  | Headless mode completely disables the editor popup. Use the events along with [applyTemplate](https://github.com/recogito/annotorious/wiki/API-Reference#applytemplatetemplate-openeditor) to control the annotation lifecycle from outside via the API. Note that headless mode currently doesn’t support shape editing (only creation). | `false`    |
+| `headless`  | Headless mode completely disables the editor popup. Use the events along with [applyTemplate](https://github.com/recogito/annotorious/wiki/API-Reference#applytemplatetemplate-openeditor) to control the annotation lifecycle from outside via the API. Note that headless mode currently doesn’t support shape editing - only shape creation. | `false`    |
 
 <br/><br/>
 
