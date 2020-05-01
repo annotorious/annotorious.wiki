@@ -3,7 +3,9 @@ If you use npm, `npm install @recogito/annotorious` and then
 ```javascript
 import { Annotorious } from '@recogito/annotorious';
 
-const anno = new Annotorious(document.getElementById('my-image'));
+const anno = new Annotorious({
+  image: document.getElementById('my-image')
+});
 ```
 
 Otherwise download the [latest release](https://github.com/recogito/annotorious/releases/latest)
