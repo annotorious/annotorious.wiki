@@ -1,6 +1,13 @@
-If you use npm, `npm install @recogito/annotorious`. Otherwise download the 
-[latest release](https://github.com/recogito/annotorious/releases/latest) and
-add the script to your HTML page at the end of the `<body>` section.
+If you use npm, `npm install @recogito/annotorious` and then
+
+```javascript
+import { Annotorious } from '@recogito/annotorious';
+
+const anno = new Annotorious(document.getElementById('my-image'));
+```
+
+Otherwise download the [latest release](https://github.com/recogito/annotorious/releases/latest)
+and add the script to your HTML page at the end of the `<body>` section.
 
 ```html
 <body>
