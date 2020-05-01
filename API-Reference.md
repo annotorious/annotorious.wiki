@@ -12,7 +12,7 @@ The configuration must be an object with the following properties:
 |-------------|-------------------------------------------------------------------------------------|---------|
 | `image`     | __REQUIRED__ the DOM image element to make annotate-able or, alternatively, it the element ID | -       |
 | `readOnly`  | Set to `true` to display annotations read-only            | `false`    |
-| `headless`  | Headless mode completely disables the editor popup, and will only fire `selectAnnotation`, `createAnnotation` and mouse events. Use in conjunction with [applyTemplate](https://github.com/recogito/annotorious/wiki/API-Reference#applytemplatetemplate-openeditor) | `false`    |
+| `headless`  | Headless mode completely disables the editor popup. `selectAnnotation`, `createAnnotation` and mouse hover events are still fired. Meant to be used in conjunction with [applyTemplate](https://github.com/recogito/annotorious/wiki/API-Reference#applytemplatetemplate-openeditor). | `false`    |
 
 <br/><br/>
 
