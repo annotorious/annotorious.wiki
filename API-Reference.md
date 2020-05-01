@@ -10,8 +10,8 @@ The configuration must be an object with the following properties:
 
 | Property    | Value                                                                               | Default |
 |-------------|-------------------------------------------------------------------------------------|---------|
-| `image`     | __REQUIRED__ the IMG element to make annotateable or, alternatively, its ID         | -       |
-| `readOnly`  | Set to `true` to display annotations read-only            | false       |
+| `image`     | __REQUIRED__ the DOM image element to make annotate-able or, alternatively, it the element ID | -       |
+| `readOnly`  | Set to `true` to display annotations read-only            | `false`    |
 
 <br/><br/>
 
