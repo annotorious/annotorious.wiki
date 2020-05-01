@@ -8,9 +8,10 @@ var anno = Annotorious.init(config);
 
 The configuration must be an object with the following properties:
 
-| Property    | Value                                                                                   |
-|-------------|-----------------------------------------------------------------------------------------|
-| `image  `   | __REQUIRED__ the IMG element to make annotateable or, alternatively, its ID             |
+| Property    | Value                                                                               | Default |
+|-------------|-------------------------------------------------------------------------------------|---------|
+| `image`     | __REQUIRED__ the IMG element to make annotateable or, alternatively, its ID         | -       |
+| `readOnly`  | Set to `true` to display annotations read-only            | false       |
 
 <br/><br/>
 
