@@ -2,6 +2,7 @@ Annotorious is a JavaScript library that adds drawing and commenting functionali
 
 - [Getting Started](https://github.com/recogito/annotorious/wiki/Getting-Started)
   - [Annotorious and the W3C Web Annotation Model](https://github.com/recogito/annotorious/wiki/Web-Annotation-Model)
+  - [Storing Annotations](https://github.com/recogito/annotorious/wiki/Storing-Annotations)
 - [Online Demo](https://recogito.github.io/annotorious/)
 - Examples & How-tos
   - Using the lifecycle events to store annotations
