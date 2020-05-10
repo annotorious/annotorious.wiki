@@ -14,7 +14,7 @@ You need to subscribe to these events, and execute the corresponding write opera
 
 ```javascript
 anno.on('createAnnotation', function(annotation) {
-  // This part depends entirely on how your backend
+  // This part depends entirely on how your backend works
   axios.post('http://www.example.com/annotations/).then((response) => {
     console.log('Stored.');
   });
