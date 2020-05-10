@@ -6,7 +6,7 @@ deleting JSON records. All you need to do is wire up the Firebase storage SDK op
 
 E.g. when Annotorious fires the `createAnnotation` event, store the annotation
 via the `.add()` method on the cloud database. Storage operations return a `Promise`, so you can execute
-code after completion and handle connection errors.
+code after completion, and handle connection errors.
 
 ```javascript
 anno.on('createAnnotation', function(annotation) {
