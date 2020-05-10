@@ -4,7 +4,7 @@ through [Firebase](https://firebase.google.com/), a web application development 
 Firebase includes a cloud-based document database with a JavaScript SDK for storing, updating and 
 deleting JSON records. All you need to do is wire up the SDK operations with the corresponding events
 from Annotorious. E.g. when Annotorious fires the `createAnnotation` event, you store the annotation
-via `.add()` method on the cloud database. Storage operations return a `Promise`, so you can execute
+via the `.add()` method on the cloud database. Storage operations return a `Promise`, so you can execute
 code after completion and handle connection errors.
 
 ```javascript
