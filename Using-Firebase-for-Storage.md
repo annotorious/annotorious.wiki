@@ -9,7 +9,7 @@ code after completion and handle connection errors.
 
 ```javascript
 anno.on('createAnnotation', function(annotation) {
-  db.collection('my-annotations').add(annotation).then(function() {
+  db.collection('annotations').add(annotation).then(function() {
     console.log('Stored annotation');
   });
 });
@@ -83,15 +83,6 @@ The HTML below provides a minimal, but fully working storage example.
             doc.ref.delete();
           });
         });
-
-        // Bonus coolness: listen for realtime updates on this image
-        // and roll your own GoogleDrive-like realtime collab!
-        db.collection('annotations').where('target.source', '==', image.src)
-          .onSnapshot(function(querySnapshot) {
-            querySnapshot.docChanges().forEach(function(change) {
-              console.log(change.type, change.doc.data());
-            });
-          });
       }
     </script>
   </head>
