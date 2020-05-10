@@ -1,3 +1,7 @@
+A quick and easy way to set up your own cloud-based annotation server is through [Firebase](https://firebase.google.com/), a web application development platform by Google. Firebase
+has an SDK for storing, updating an deleting JSON records. All you need to do is wire those
+operations with the corresponding events from Annotorious.  
+
 ```html
 <!DOCTYPE html>
 <html>
