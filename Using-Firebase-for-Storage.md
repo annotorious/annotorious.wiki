@@ -2,8 +2,9 @@ A quick and easy way to set up your own annotation store without managing your o
 through [Firebase](https://firebase.google.com/), a web application development platform by Google.
  
 Firebase includes a cloud-based document database with a JavaScript SDK for storing, updating and 
-deleting JSON records. All you need to do is wire up the Firebase storage SDK operations with the corresponding events
-from Annotorious. E.g. when Annotorious fires the `createAnnotation` event, you store the annotation
+deleting JSON records. All you need to do is wire up the Firebase storage SDK operations with the corresponding events from Annotorious.
+
+E.g. when Annotorious fires the `createAnnotation` event, store the annotation
 via the `.add()` method on the cloud database. Storage operations return a `Promise`, so you can execute
 code after completion and handle connection errors.
 
