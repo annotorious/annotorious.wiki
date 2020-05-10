@@ -1,4 +1,15 @@
-There is currently no out-of-the box solution for storing annotations. You need to use the [API](https://github.com/recogito/annotorious/wiki/API-Reference) to roll your own server-side storage. 
-(Hint: see the [events](https://github.com/recogito/annotorious/wiki/API-Reference#events) in particular.)
+To save annotations, you need an annotation server or database backend where you can store them.
+Annotorious (as well as its sister project [RecogitoJS](https://github.com/recogito/recogito-js)) __do not 
+include their own storage solution__. They provide __the user interface functionality__ for annotation 
+__only__. To store annotations, you need to connect them to your own backend, using the [API](https://github.com/recogito/annotorious/wiki/API-Reference).
 
-However we are working on a few ideas and code samples that will make this easier in the future. Watch this space.
+When an annotation is created, updated or deleted by the user, Annotorious emits events through the API.
+You need to subscribe to these events, and execute the corresponding write operations to your backend. 
+
+```javascript
+anno.on('createAnnotation', function(annotation) {
+  // This part depends entirely on how your backend works
+  axios.post('http://www.example.com/annotations/).then(response => console.log('Stored.'));
+});
+```
+
