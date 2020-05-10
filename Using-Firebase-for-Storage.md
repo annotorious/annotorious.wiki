@@ -1,6 +1,21 @@
-A quick and easy way to set up your own cloud-based annotation server is through [Firebase](https://firebase.google.com/), a web application development platform by Google. Firebase
-has an SDK for storing, updating an deleting JSON records. All you need to do is wire those
-operations with the corresponding events from Annotorious.  
+A quick and easy way to set up your own annotation store without managing your own server is 
+through [Firebase](https://firebase.google.com/), a web application development platform by Google.
+ 
+Firebase includes a cloud-based document database with a JavaScript SDK for storing, updating and 
+deleting JSON records. All you need to do is wire up the SDK operations with the corresponding events
+from Annotorious. E.g. when Annotorious fires the `createAnnotation` event, you store the annotation
+via `.add()` method on the cloud database. Storage operations return a `Promise`, so you can execute
+code after completion and handle connection errors.
+
+```javascript
+anno.on('createAnnotation', function(annotation) {
+  db.collection('my-annotations').add(annotation).then(function() {
+    console.log('Stored annotation');
+  });
+});
+```
+
+The HTML below provides a minimal, but fully working storage example.
 
 ```html
 <!DOCTYPE html>
@@ -9,21 +24,6 @@ operations with the corresponding events from Annotorious.
     <meta charset="utf-8" />
     <title>Annotorious | Firebase Demo</title>
     <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
-    <style>
-      html, body {
-        padding:20px;
-        margin:0px;
-      }
-
-      p.caption {
-        font-family:Arial, Helvetica, sans-serif;
-        color:#8f8f8f;
-      }
-
-      p.caption a {
-        color:#3f3f3f;
-      }
-    </style>
     <script src="https://recogito.github.io/annotorious/annotorious.min.js"></script>
     <script src="https://www.gstatic.com/firebasejs/7.14.3/firebase-app.js"></script>
     <script src="https://www.gstatic.com/firebasejs/7.14.3/firebase-firestore.js"></script>
@@ -57,10 +57,11 @@ operations with the corresponding events from Annotorious.
         var anno = Annotorious.init({ image });
 
         // Load annotations for this image
-        db.collection('annotations').where('target.source', '==', image.src).get().then(function(querySnapshot) {
-          var annotations = querySnapshot.docs.map(function(doc) { return doc.data() });
-          anno.setAnnotations(annotations);
-        });
+        db.collection('annotations').where('target.source', '==', image.src)
+          .get().then(function(querySnapshot) {
+            var annotations = querySnapshot.docs.map(function(doc) { return doc.data() });
+            anno.setAnnotations(annotations);
+          });
 
         anno.on('createAnnotation', function(a) {
           db.collection('annotations').add(a).then(function() {
@@ -82,11 +83,12 @@ operations with the corresponding events from Annotorious.
 
         // Bonus coolness: listen for realtime updates on this image
         // and roll your own GoogleDrive-like realtime collab!
-        db.collection('annotations').where('target.source', '==', image.src).onSnapshot(function(querySnapshot) {
-          querySnapshot.docChanges().forEach(function(change) {
-            console.log(change.type, change.doc.data());
+        db.collection('annotations').where('target.source', '==', image.src)
+          .onSnapshot(function(querySnapshot) {
+            querySnapshot.docChanges().forEach(function(change) {
+              console.log(change.type, change.doc.data());
+            });
           });
-        });
       }
     </script>
   </head>
