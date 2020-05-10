@@ -59,7 +59,10 @@ The HTML below provides a minimal, but fully working storage example.
         // Load annotations for this image
         db.collection('annotations').where('target.source', '==', image.src)
           .get().then(function(querySnapshot) {
-            var annotations = querySnapshot.docs.map(function(doc) { return doc.data() });
+            var annotations = querySnapshot.docs.map(function(doc) { 
+              return doc.data(); 
+            });
+
             anno.setAnnotations(annotations);
           });
 
