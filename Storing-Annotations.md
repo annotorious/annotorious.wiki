@@ -24,4 +24,4 @@ anno.on('createAnnotation', function(annotation) {
 ## Using Cloud Storage Services
 
 If you don't want to run your own application backend, cloud storage services offer a good alternative.
-See [this example for using Google Firebase](https://github.com/recogito/annotorious/wiki/Using-Firebase-for-Storage) to create your own free & personal annotation store with minimal effort.
+See [this example for using Google Firebase](https://github.com/recogito/annotorious/wiki/Using-Firebase-for-Storage) to create your own free & personal annotation store with minimum effort.
