@@ -5,7 +5,7 @@ Firebase includes a cloud-based document database with a JavaScript SDK for stor
 deleting JSON records. All you need to do is wire up the Firebase storage SDK operations with the corresponding events from Annotorious.
 
 E.g. when Annotorious fires the `createAnnotation` event, store the annotation
-via the `.add()` method on the cloud database. Storage operations return a `Promise`, so you can execute
+via the `.add()` method on the cloud storage SDK. Storage operations return a `Promise`, so you can execute
 code after completion, and handle connection errors.
 
 ```javascript
