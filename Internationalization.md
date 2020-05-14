@@ -27,7 +27,4 @@ In order to add a new translation:
 - Copy the dictionary above, and replace the translations accordingly.
 - [Send us a pull request](https://www.freecodecamp.org/news/how-to-make-your-first-pull-request-on-github-3/)
 
-The `recogito-client-core` package is shared between Annotorious, the [Annotorious OpenSeadragon plugin](https://github.com/recogito/annotorious-openseadragon) and the [RecogitoJS](https://github.com/recogito/recogito-js) text annotation tool. Therefore, your translation benefits everyone
-using any of these three tools.
-
 Many thanks in advance! If you have questions, do get in touch via the [Annotorious chat on Gitter](https://gitter.im/recogito/annotorious). 
