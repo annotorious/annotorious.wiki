@@ -11,5 +11,5 @@ Annotorious is a JavaScript library that adds drawing and commenting functionali
 - [Contributing to Annotorious](https://github.com/recogito/annotorious/wiki/Contributing)
   - [Guided tour of the codebase](https://github.com/recogito/annotorious/wiki/Guided-Tour)
   - [Creating custom editor components](https://github.com/recogito/annotorious/wiki/Creating-Custom-Widgets)
-  - [Help us translate the UI](https://github.com/recogito/annotorious/wiki/Help-Us-Translate)
+  - [Help translate the UI](https://github.com/recogito/annotorious/wiki/Help-Translate-the-UI)
 - [Acknowledgements](https://github.com/recogito/annotorious/wiki/Acknowledgements)
