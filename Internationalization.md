@@ -38,3 +38,4 @@ Many thanks in advance! If you have questions, do get in touch via the [Annotori
 | German   | de  | Done   | [messages_de.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_de.json) |
 | Spanish  | es  | Done  | [messages_es.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_es.json) |
 
+Your language isn't on this list? Consider contributing :-)
