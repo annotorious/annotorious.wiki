@@ -28,3 +28,13 @@ In order to add a new translation:
 - [Send us a pull request](https://www.freecodecamp.org/news/how-to-make-your-first-pull-request-on-github-3/)
 
 Many thanks in advance! If you have questions, do get in touch via the [Annotorious chat on Gitter](https://gitter.im/recogito/annotorious). 
+
+## Available translation so far
+
+| Language | ISO | Status | Dictionary file |
+|----------|-----|--------|-----------------|
+| Arabic   | ar  | Done   | [messages_ar.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_ar.json) |
+| Galician | gl  | Done   | [messages_gl.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_gl.json) |
+| German   | de  | Done   | [messages_de.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_de.json) |
+| Spanish  | es  | Done  | [messages_es.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_es.json) |
+
