@@ -29,7 +29,7 @@ In order to add a new translation:
 
 Many thanks in advance! If you have questions, do get in touch via the [Annotorious chat on Gitter](https://gitter.im/recogito/annotorious). 
 
-## Available translation so far
+## Available translations so far
 
 | Language | ISO | Status | Dictionary file |
 |----------|-----|--------|-----------------|
