@@ -31,11 +31,11 @@ Many thanks in advance! If you have questions, do get in touch via the [Annotori
 
 ## Available translations so far
 
-| Language | ISO | Status | Dictionary file |
-|----------|-----|--------|-----------------|
-| Arabic   | ar  | Done   | [messages_ar.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_ar.json) |
-| Galician | gl  | Done   | [messages_gl.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_gl.json) |
-| German   | de  | Done   | [messages_de.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_de.json) |
-| Spanish  | es  | Done  | [messages_es.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_es.json) |
+| Locale | Language | Status | Dictionary file |
+|--------|----------|--------|-----------------|
+| ar | Arabic   | Done   | [messages_ar.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_ar.json) |
+| gl | Galician | Done   | [messages_gl.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_gl.json) |
+| de | German   | Done   | [messages_de.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_de.json) |
+| es | Spanish  | Done  | [messages_es.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_es.json) |
 
 Your language isn't on this list? Consider contributing :-)
