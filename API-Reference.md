@@ -87,7 +87,12 @@ Shows or hides the annotation layer.
 
 ### `selectAnnotation(arg)`
 
-Selects an annotation on the image, highlighting its shape and opening the editor popup.
+Selects an annotation programmatically, highlighting its shape, and opening the editor popup. 
+
+- If no argument is provided (or the annotation or ID is unknown), this method will deselect 
+  the current selection, if any
+- The method will return the selected annotation as a result
+- Note that the the `selectAnnotation` event will __not__ fire when using this method
 
 | Argument  | Value                                    |
 |-----------|------------------------------------------|
