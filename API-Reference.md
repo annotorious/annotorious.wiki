@@ -152,7 +152,9 @@ all event handlers for this event will be unsubscribed.
 
 ### `selectAnnotation(annotation)` 
 
-Fired when the user selects an annotation.
+Fired when the user selects an annotation. Note that this event will __not__ fire when 
+the selection is made programmatically through the `selectAnnotation(arg)` API method.
+__
 
 | Argument     | Value                                      |
 |--------------|--------------------------------------------|
