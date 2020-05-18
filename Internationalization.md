@@ -36,7 +36,7 @@ Many thanks in advance! If you have questions, do get in touch via the [Annotori
 | Locale | Language | Status | Dictionary file |
 |--------|----------|--------|-----------------|
 | ar | Arabic   | Partial   | [messages_ar.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_ar.json) |
-| de | German   | Partial   | [messages_de.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_de.json) |
+| de | German   | Complete | [messages_de.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_de.json) |
 | it | Italian | Partial   | [messages_it.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_it.json) |
 | es | Spanish  | Partial  | [messages_es.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_es.json) |
 | gl | Galician | Partial   | [messages_gl.json](https://github.com/recogito/recogito-client-core/blob/master/src/i18n/messages_gl.json) |
